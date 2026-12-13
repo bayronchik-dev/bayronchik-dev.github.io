@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bayronchik — Telegram-боты и сайты для бизнеса</title>
+<meta name="description" content="Делаю Telegram-ботов и сайты для малого бизнеса в Минске: запись клиентов, каталоги, лендинги.">
+<style>
+  :root { --bg:#0b0b0f; --card:#16161c; --text:#f4f4f5; --muted:#a1a1aa; --accent:#7c5cff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+  .wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+  header { padding:72px 0 48px; }
+  .tag { color:var(--accent); font-weight:700; letter-spacing:3px; font-size:13px; }
+  h1 { font-size:clamp(32px,9vw,52px); line-height:1.1; margin:14px 0; }
+  .sub { color:var(--muted); max-width:520px; margin-bottom:28px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; padding:14px 26px; border-radius:999px; font-weight:700; text-decoration:none; }
+  .btn.ghost { background:transparent; border:1px solid #2a2a33; color:var(--text); margin-left:8px; }
+  section { padding:36px 0; }
+  h2 { font-size:24px; margin-bottom:18px; }
+  .card { background:var(--card); border-radius:16px; padding:20px; margin-bottom:14px; }
+  .card h3 { margin-bottom:6px; }
+  .card p { color:var(--muted); }
+  .links { margin-top:14px; display:flex; flex-wrap:wrap; gap:10px; }
+  .links a { color:var(--accent); text-decoration:none; font-weight:600; }
+  ul.steps { list-style:none; counter-reset:s; }
+  ul.steps li { counter-increment:s; margin-bottom:12px; padding-left:44px; position:relative; color:var(--muted); }
+  ul.steps li::before { content:counter(s); position:absolute; left:0; top:0; width:30px; height:30px; border-radius:50%; background:var(--card); color:var(--accent); font-weight:700; display:flex; align-items:center; justify-content:center; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:36px 0 56px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="tag">BAYRONCHIK-DEV</div>
+    <h1>Telegram-боты и сайты для вашего бизнеса</h1>
+    <p class="sub">Помогаю малому бизнесу в Минске принимать заявки и записи автоматически: бот отвечает клиентам, сайт показывает услуги, вы получаете уведомления.</p>
+    <a class="btn" href="https://t.me/bayronch1k">Написать в Telegram</a>
+    <a class="btn ghost" href="#works">Мои работы</a>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Что я делаю</h2>
+    <div class="card">
+      <h3>🤖 Telegram-боты</h3>
+      <p>Запись клиентов, каталоги и заказы, ответы на частые вопросы, уведомления вам о каждой заявке.</p>
+    </div>
+    <div class="card">
+      <h3>🌐 Сайты-визитки и лендинги</h3>
+      <p>Современный дизайн, удобно открывается на телефоне, кнопка записи или связи в один тап.</p>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <h2>Мои работы</h2>
+    <div class="card">
+      <h3>BLADE — барбершоп (демо-проект)</h3>
+      <p>Сайт с услугами и ценами плюс Telegram-бот: клиент выбирает услугу и время, а администратор сразу получает уведомление о записи.</p>
+      <div class="links">
+        <a href="https://bayronchik-dev.github.io/barbershop-demo/">Открыть сайт →</a>
+        <a href="https://t.me/blade_minsk_bot">Попробовать бота →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Как мы работаем</h2>
+    <ul class="steps">
+      <li>Вы пишете, что нужно, и я уточняю детали.</li>
+      <li>Называю цену и срок до начала работы.</li>
+      <li>Делаю и показываю результат, вносим правки.</li>
+      <li>Запускаю и помогаю с поддержкой после сдачи.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Связаться</h2>
+    <div class="card">
+      <p>Стоимость зависит от задачи, обсуждаем в личных сообщениях.</p>
+      <div class="links"><a href="https://t.me/bayronch1k">Telegram: @bayronch1k</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>© Bayronchik</footer>
+</body>
+</html>
